@@ -1,0 +1,82 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+    
+.container{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:350px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+    
+/*Titulo*/
+h1{
+    text-align:center;
+}
+
+/*Cuadro de texto*/
+.input-section{
+    display:flex;
+    gap:10px;
+}
+    
+input{
+    flex:1;
+    padding:10px;
+}
+    
+/*botones*/
+button{
+    background:#333;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+}
+    
+button:hover{
+    background:#555;
+}
+ 
+    
+/*Lista de tareas*/
+ul{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+/*checkbox*/
+li{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#eee;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:6px;
+    transition:0.2s;
+}
+    
+li span{
+    flex:1;
+    margin-left:10px;
+}
+
+li:hover{
+    transform:scale(1.02);
+    background:#e4e4e4;
+}
+
+/*Tarea completada*/
+.completed{
+    text-decoration: line-through;
+    opacity:0.6;
+}   
